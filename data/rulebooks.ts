@@ -1,4 +1,4 @@
-import type { Game } from "@/lib/registration";
+export type Game = "BGMI" | "Free Fire";
 
 export type Rulebook = {
   game: Game;

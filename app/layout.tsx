@@ -9,9 +9,9 @@ const archivo = Archivo({
 });
 
 export const metadata: Metadata = {
-  title: "E-Sports Club CUJ",
+  title: "CUJ Esports — Tournament History",
   description:
-    "The competitive gaming community of Central University of Jammu.",
+    "Completed event history and tournament results from CUJ Esports.",
 };
 
 export default function RootLayout({

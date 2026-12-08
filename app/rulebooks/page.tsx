@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import { RULEBOOKS } from "@/data/rulebooks";
 
 export const metadata: Metadata = {
-  title: "Rulebooks — Dominion 2026 | E-Sports Club CUJ",
-  description: "Official BGMI and Free Fire rulebooks for Dominion 2026.",
+  title: "Dominion 2026 Rulebooks — CUJ Esports",
+  description:
+    "Event records for the BGMI and Free Fire competitions at Dominion 2026.",
 };
 
 export default function RulebooksPage() {
@@ -13,15 +14,16 @@ export default function RulebooksPage() {
     <main className="rulebooks-page">
       <nav className="page-nav" aria-label="Page navigation">
         <a href="/">Home</a>
-        <a href="/register">Register</a>
+        <a href="/#dominion">Dominion results</a>
       </nav>
 
       <header className="rulebooks-page__hero">
-        <p className="meta">Dominion 2026 · Official documents</p>
+        <p className="meta">Dominion 2026 · Event records</p>
         <h1 className="dsp">Game rulebooks</h1>
         <p>
-          Read the rules for your game before registering. Each PDF opens in a
-          new tab and can also be downloaded for offline access.
+          These official game rules are retained as part of the Dominion 2026
+          event record. Each PDF opens in a new tab and can also be downloaded
+          for offline reference.
         </p>
       </header>
 
@@ -55,11 +57,11 @@ export default function RulebooksPage() {
 
       <aside className="rulebooks-page__cta">
         <div>
-          <p className="meta">Ready to compete?</p>
-          <h2>Choose your game and register your squad.</h2>
+          <p className="meta">Dominion 2026</p>
+          <h2>See the confirmed tournament winners.</h2>
         </div>
-        <a className="button" href="/register">
-          Register now <span aria-hidden="true">→</span>
+        <a className="button" href="/#dominion">
+          View results <span aria-hidden="true">→</span>
         </a>
       </aside>
     </main>
